@@ -24,6 +24,10 @@ Setiap `push` ke `main` mengemas kini laman dalam masa kira-kira satu minit.
 Nama lama *Madrasah Al-Ittihadiah* hanya dikekalkan dalam bahagian sejarah
 sebagai nama asal sekolah (1957), bukan nama semasa.
 
+Lencana dalam header, footer dan ikon pelayar ialah lencana sekolah yang
+diberikan pihak sekolah. Fail asal berlatar checkerboard telah dibersihkan
+menjadi PNG berlatar lutsinar (`assets/img/logo-sekolah.png`).
+
 ## Struktur fail
 
 ```
@@ -32,6 +36,9 @@ assets/css/styles.css          Design tokens, komponen, layout responsif
 assets/js/main.js              Header, menu mudah alih, reveal, pautan aktif
 assets/img/peta-ketereh.jpg    Peta statik + pin GPS sekolah (© OpenStreetMap contributors)
 assets/img/sekolah-himpunan.jpg  Foto sebenar sekolah (versi 1400px & 640px)
+assets/img/logo-sekolah.png    Lencana sekolah, latar lutsinar (600px)
+assets/img/icon-192.png        Ikon pelayar
+assets/img/apple-touch-icon.png  Ikon iOS (latar krim)
 assets/img/og-cover.jpg        Imej pratonton pautan (1200×630)
 design-system/smuaitp/MASTER.md  Rujukan visual & kandungan
 .nojekyll                      Lumpuhkan pemprosesan Jekyll di GitHub Pages
