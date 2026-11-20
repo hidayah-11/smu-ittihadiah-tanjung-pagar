@@ -1,0 +1,80 @@
+# SMU(A) Ittihadiah Tanjung Pagar — Landing Page
+
+Landing page statik (HTML + CSS + JavaScript tulen, tanpa build step) untuk
+SMU(A) Ittihadiah Tanjung Pagar, Ketereh, Kota Bharu.
+
+**Laman langsung:** https://ittihadiahtanjungpagar.github.io/smu-ittihadiah-tanjung-pagar/
+
+## Terbitan (GitHub Pages)
+
+Laman dihoskan dengan GitHub Pages daripada cawangan `main` (folder akar).
+Fail `.nojekyll` memastikan aset dihidangkan tanpa pemprosesan Jekyll.
+
+```bash
+git push origin main
+```
+
+Setiap `push` ke `main` mengemas kini laman dalam masa kira-kira satu minit.
+
+## Penamaan rasmi
+
+- **Nama penuh:** Sekolah Menengah Agama (A) Ittihadiah Tanjung Pagar
+- **Nama ringkas:** SMU(A) Ittihadiah Tanjung Pagar
+
+Nama lama *Madrasah Al-Ittihadiah* hanya dikekalkan dalam bahagian sejarah
+sebagai nama asal sekolah (1957), bukan nama semasa.
+
+## Struktur fail
+
+```
+index.html                     Halaman utama + kandungan
+assets/css/styles.css          Design tokens, komponen, layout responsif
+assets/js/main.js              Header, menu mudah alih, reveal, pautan aktif
+assets/img/peta-ketereh.jpg    Peta statik + pin GPS sekolah (© OpenStreetMap contributors)
+assets/img/sekolah-himpunan.jpg  Foto sebenar sekolah (versi 1400px & 640px)
+assets/img/og-cover.jpg        Imej pratonton pautan (1200×630)
+design-system/smuaitp/MASTER.md  Rujukan visual & kandungan
+.nojekyll                      Lumpuhkan pemprosesan Jekyll di GitHub Pages
+```
+
+## Cara jalankan
+
+Buka `index.html` terus dalam pelayar, atau jalankan pelayan statik:
+
+```bash
+python -m http.server 4173
+# http://localhost:4173/
+```
+
+Font dimuatkan dari Google Fonts (Cormorant Garamond, Plus Jakarta Sans, Amiri).
+Jika tiada sambungan, pelayar menggunakan font fallback tempatan.
+
+## Kandungan & ketepatan
+
+Teks disusun daripada `Kajian_Profil_SMUA_Al_Ittihadiah_Tanjung_Pagar.docx`
+(laporan kajian sumber awam bertarikh 20 November 2026). Nota "perlu pengesahan"
+sengaja dikekalkan pada bahagian sejarah, kurikulum, aktiviti, kemudahan dan peta.
+Laman ini **belum disahkan** sebagai profil rasmi sekolah/YIK.
+
+Sebelum diterbitkan secara rasmi, sahkan dengan pihak sekolah:
+
+- Nama pengetua/mudir, enrolmen semasa, jadual peperiksaan dan kurikulum.
+- Status pembaikan bumbung dan saluran sumbangan yang sah.
+- E-mel `smuaitp@gmail.com` (rekod lama).
+- Alamat pos rasmi (GPS sekolah sudah ditanda pada peta).
+
+## GPS sekolah
+
+Koordinat **5.9587046, 102.2216151** diperoleh daripada pautan Google Maps
+yang diberikan pihak sekolah: https://maps.app.goo.gl/V4wc6zFqbLZqBuCR9
+Pin ini dilukis terus pada `assets/img/peta-ketereh.jpg` (data peta © OpenStreetMap
+contributors) supaya kekal selari dengan imej walaupun imej dipangkas.
+
+## Design ringkas
+
+- **Arah visual:** editorial warisan — hijau hutan, emas pudar, krim, tipografi serif besar.
+- **Aksesibiliti:** Lighthouse 100/100/100 (accessibility, best practices, SEO);
+  menyokong `prefers-reduced-motion`, fokus keyboard, skip link, dan kontras ≥4.5:1.
+- **Responsif:** diuji pada 375px, 768px, 1000px dan 1440px.
+- **Peta:** imej statik digunakan (tiada iframe pihak ketiga) dengan atribusi
+  OpenStreetMap dan pautan carian Google Maps.

@@ -1,0 +1,11 @@
+# Alat pembangunan & artifak tempatan (bukan sebahagian daripada laman)
+.taste-skill/
+.impeccable/
+shots/
+node_modules/
+*.log
+
+# Sistem operasi
+Thumbs.db
+desktop.ini
+.DS_Store
