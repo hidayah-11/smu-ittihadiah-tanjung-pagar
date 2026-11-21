@@ -16,4 +16,7 @@ Assert 'hubungi heading plain' ($hubungi -match 'Hubungi pihak sekolah\.')
 Assert 'hubungi eyebrow 08' ($hubungi -match '>08</span>Hubungi')
 Assert 'admissions has unverified note' ($admissions -match 'belum disahkan')
 Assert 'no invented fee amount' ($html -notmatch 'RM[0-9]')
+$navHrefs = [regex]::Matches($nav, '<a href="#([^"]+)"') | ForEach-Object { $_.Groups[1].Value }
+$expected = @('tentang','sejarah','dprk','kurikulum','kehidupan','kemudahan','kemasukan','hubungi')
+Assert 'nav order matches section numbers' (($navHrefs -join ',') -eq ($expected -join ','))
 if ($fail) { exit 1 } else { 'ALL PASS'; exit 0 }
