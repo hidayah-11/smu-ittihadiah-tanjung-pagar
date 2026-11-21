@@ -1,7 +1,7 @@
-# SMU(A) Al-Ittihadiah Tanjung Pagar — Landing Page
+# SMU(A) Ittihadiah Tanjung Pagar — Landing Page
 
 Landing page statik (HTML + CSS + JavaScript tulen, tanpa build step) untuk
-SMU(A) Al-Ittihadiah Tanjung Pagar, Ketereh, Kota Bharu.
+SMU(A) Ittihadiah Tanjung Pagar, Ketereh, Kota Bharu.
 
 **Laman langsung:** https://ittihadiahtanjungpagar.github.io/smu-ittihadiah-tanjung-pagar/
 
@@ -18,17 +18,18 @@ Setiap `push` ke `main` mengemas kini laman dalam masa kira-kira satu minit.
 
 ## Penamaan rasmi
 
-- **Nama penuh:** SMU(A) Al-Ittihadiah Tanjung Pagar
-- **Bentuk panjang:** Sekolah Menengah Agama (A) Al-Ittihadiah Tanjung Pagar
-- **Nama ringkas:** SMU(A) Al-Ittihadiah
+- **Nama penuh:** SMU(A) Ittihadiah Tanjung Pagar
+- **Bentuk panjang:** Sekolah Menengah Agama (A) Ittihadiah Tanjung Pagar
+- **Nama ringkas:** SMU(A) Ittihadiah
 
-Ejaan *Al-Ittihadiah* digunakan pada lencana dan nama rasmi. Bentuk
-*Madrasah Al-Ittihadiah* hanya dikekalkan dalam bahagian sejarah sebagai nama
+Ejaan rasmi dalam teks laman ialah *Ittihadiah*, tanpa awalan "Al-".
+Bentuk *Madrasah Ittihadiah* dikekalkan dalam bahagian sejarah sebagai nama
 asal sekolah (1957).
 
 Lencana dalam header, footer dan ikon pelayar ialah lencana sekolah yang
-diberikan pihak sekolah. Fail asal berlatar checkerboard telah dibersihkan
-menjadi PNG berlatar lutsinar (`assets/img/logo-sekolah.png`).
+diberikan pihak sekolah. Imej lencana itu sendiri menggunakan ejaan tersendiri
+("SMU(A) AL-ITTIHADIAH") dan tidak diubah. Fail asal berlatar checkerboard
+telah dibersihkan menjadi PNG berlatar lutsinar (`assets/img/logo-sekolah.png`).
 
 ## Struktur fail
 
