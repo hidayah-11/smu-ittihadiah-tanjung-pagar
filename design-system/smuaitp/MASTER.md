@@ -1,4 +1,4 @@
-# Master Design System — SMU(A) Ittihadiah Tanjung Pagar
+# Master Design System — SMU(A) Al-Ittihadiah Tanjung Pagar
 
 Sumber tunggal untuk keputusan visual laman. Semua nilai tersedia sebagai CSS
 custom properties dalam `assets/css/styles.css`.
@@ -9,8 +9,8 @@ custom properties dalam `assets/css/styles.css`.
   hierarki tipografi yang jelas, tiada bayang berlebihan.
 - **Hormat pada kandungan.** Fakta sejarah dan maklumat yang belum disahkan
   dinyatakan dengan terus terang, bukan disembunyikan.
-- **Nama konsisten.** Guna *SMU(A) Ittihadiah Tanjung Pagar* (ringkas) atau
-  *Sekolah Menengah Agama (A) Ittihadiah Tanjung Pagar* (penuh). *Madrasah
+- **Nama konsisten.** Guna *SMU(A) Al-Ittihadiah Tanjung Pagar* (ringkas) atau
+  *Sekolah Menengah Agama (A) Al-Ittihadiah Tanjung Pagar* (penuh). *Madrasah
   Al-Ittihadiah* hanya untuk rujukan sejarah 1957.
 - **Senyap pada pergerakan.** Entrance sekali semasa load pada hero sahaja; tiada
   reveal skrol, animasi auto-putar, parallax atau emoji sebagai ikon.

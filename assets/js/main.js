@@ -1,5 +1,5 @@
 /* =========================================================
-   SMU(A) Ittihadiah Tanjung Pagar
+   SMU(A) Al-Ittihadiah Tanjung Pagar
    Interaksi: header, menu mudah alih, reveal, pautan aktif
    ========================================================= */
 (function () {
