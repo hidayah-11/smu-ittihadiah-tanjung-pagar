@@ -936,6 +936,10 @@ body.past-hero .header-cta {
   object-fit: cover;
   object-position: 50% 58%;
 }
+.photo-slot--portrait .photo-slot-frame { aspect-ratio: 3 / 4; }
+.photo-slot--portrait .photo-slot-frame img { object-position: 50% 35%; }
+.photo-slot--square .photo-slot-frame { aspect-ratio: 1 / 1; }
+.photo-slot--square .photo-slot-frame img { object-position: 50% 45%; }
 .photo-slot-copy .card-kicker { margin-bottom: .35rem; }
 .photo-slot-title {
   font-family: var(--font-display);
