@@ -70,7 +70,7 @@ dikemas kini daripada maklumat rasmi yang diberikan pihak sekolah.
 Masih perlu disahkan dengan pihak sekolah:
 
 - Yuran, tarikh kemasukan dan dokumen pendaftaran.
-- E-mel `smuaitp@gmail.com` (rekod lama).
+- E-mel rasmi sekolah: `ittihadiahtanjungpagar@gmail.com`.
 - Status sumbangan dan saluran rasmi yang sah.
 - Alamat pos rasmi (GPS sekolah sudah ditanda pada peta).
 - Tarikh pentadbiran 1974 dalam bahagian sejarah.
