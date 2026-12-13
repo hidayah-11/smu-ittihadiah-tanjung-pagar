@@ -67,13 +67,16 @@ statistik warga sekolah, barisan pentadbir, peringkat persekolahan, peperiksaan,
 ko-kurikulum, rumah sukan, Mahrajan Riadhi, pencapaian MASSAK dan takwim — telah
 dikemas kini daripada maklumat rasmi yang diberikan pihak sekolah.
 
+Hubungan rasmi daripada kepala surat sekolah: `smuaitp@gmail.com`,
+`011-6573269` / `013-6573269`.
+
+Pendaftaran Sesi 2027: pelajar baharu pada 29 Disember 2026, pelajar sedia ada
+pada 30 Disember 2026. Tentatif dan lokasi dipaparkan dalam bahagian 07 Kemasukan.
+
 Masih perlu disahkan dengan pihak sekolah:
 
-- Yuran, tarikh kemasukan dan dokumen pendaftaran.
-- E-mel rasmi sekolah: `ittihadiahtanjungpagar@gmail.com`.
-- Status sumbangan dan saluran rasmi yang sah.
-- Alamat pos rasmi (GPS sekolah sudah ditanda pada peta).
-- Tarikh pentadbiran 1974 dalam bahagian sejarah.
+- Kadar yuran terperinci.
+- Saluran sumbangan rasmi yang sah.
 
 ## GPS sekolah
 

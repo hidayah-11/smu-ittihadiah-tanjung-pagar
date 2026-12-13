@@ -11,8 +11,8 @@ if ($Check -in @('nav','all')) {
 }
 if ($Check -in @('hero','all')) {
   $hero = [regex]::Match($html, '<div class="hero-actions">.*?</div>', 'Singleline').Value
-  Assert 'hero tel link' ($hero -match 'href="tel:\+601165732699"')
-  Assert 'hero phone label' ($hero -match 'Hubungi 011-6573 2699')
+  Assert 'hero tel link' ($hero -match 'href="tel:\+60116573269"')
+  Assert 'hero phone label' ($hero -match 'Hubungi 011-6573269')
   Assert 'hero CTA count 2' (([regex]::Matches($hero, 'class="btn ')).Count -eq 2)
 }
 if ($Check -in @('support','all')) {
